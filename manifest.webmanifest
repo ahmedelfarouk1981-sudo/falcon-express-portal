@@ -1,0 +1,12 @@
+{
+  "name": "بوابة فالكون إكسبريس الموحدة",
+  "short_name": "Falcon Portal",
+  "description": "المنصة الموحدة للموارد البشرية والتقارير والحسابات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07152b",
+  "theme_color": "#0d2240"
+}
